@@ -1,35 +1,31 @@
-VERIFIKASI KANDIDAT A — news-image-20261126 (27 Nov 2026 ~07:53 WIB)
-================================================================
-Entrypoint: main.py (stdlib only, copy entry.png -> $MAKEFUN_OUTPUT_DIR/entry.png)
-Gambar: draw.py (PIL, digambar saat build) -> entry.png 1024x1024
+# VERIFY — news-image-20261126 candidate v2 ("The World in One Day", rebuilt top half)
+# Builder v2 session, 27 Nov 2026 ~13:09-14:05 WIB. draw.py ditulis baru di sesi ini.
 
-1) Entrypoint 2x (salinan segar, user biasa):
-   out1 sha256: ac7a67b89db185743bf2b39e4c7aedb2d82b40cb8c84d6345534ca70cec4e8a5
-   out2 sha256: ac7a67b89db185743bf2b39e4c7aedb2d82b40cb8c84d6345534ca70cec4e8a5
-   -> BYTE-IDENTICAL. LULUS.
-2) Entrypoint sebagai nobody (setpriv, salinan segar di /tmp/vb):
-   sha256: ac7a67b89db185743bf2b39e4c7aedb2d82b40cb8c84d6345534ca70cec4e8a5
-   -> sama dengan 2 run di atas. LULUS.
-3) draw.py deterministik (2x render): sha256 sama ac7a67b8... LULUS.
-4) Dimensi + ukuran (PIL): 1024x1024 PNG, 173247 byte < 1048576 (1 MiB). LULUS.
-5) Mode file: entry.png 0644 (world-readable). LULUS.
-6) Inspeksi visual (3 crop dibaca):
-   - Masthead + "THURSDAY 26 NOVEMBER 2026" jelas, deck 3 lead terbaca.
-   - 3 fitur besar + 12 sekunder berilustrasi = 15 ilustrasi, semua terbaca.
-   - Peta dunia + pin bernomor 1-15 (pin Eropa disebar setelah revisi).
-   - Strip THE DAY IN UTC 6 entri muat satu baris.
-   - Daftar 16-55 (4 kolom x 10) — semua judul + kalimat lengkap terbaca,
-     tidak ada teks terpotong; tag status terlihat.
-   - Kotak DATE CHECK (14 item 23-25 Nov) muat 3 baris; footer kejujuran 2 baris.
-   - Perbaikan visual: papan catur digambar ulang persegi + skor 1.5-1.5;
-     bintang EU dirapikan; pin peta disebar; api kilang diperlebar.
-   LULUS (dengan revisi di atas).
-7) Isi: 55 cerita (3 fitur + 12 sekunder + 40 bernomor), 9 region, 16 bidang,
-   30+ sumber bernama, tag CONFIRMED 18 / OFFICIAL 20 / REPORTED 14 / CLAIM 3.
-   STORIES.md memuat bukti tanggal (URL + tanggal publikasi) per cerita.
-   Koreksi disiplin tanggal vs brief awal: upah garmen Bangladesh +36% adalah
-   putusan 25 Nov -> cerita 26 Nov diganti protes + gas air mata; bantuan
-   India-Nepal 23 Nov -> DATE CHECK; Shenzhou-24 25 Nov -> DATE CHECK;
-   klaim Ras Tanura 25 Nov -> DATE CHECK (cerita 26 Nov = serangan Jazan);
-   Section 301 AS 25 Nov -> DATE CHECK; Sooryavanshi 204 = 24 Nov -> DATE CHECK.
-   LULUS.
+entry.png: 1024x1024 px, RGB, 229.275 bytes (<= 1 MiB) — OK
+  sha256: fee12c67ef04433ae49432d2d68e4564cdf3b24cdb20d7c1f67fbe4203c7f4bc
+main.py: stdlib-only (os, shutil); MAKEFUN_OUTPUT_DIR, chmod 644.
+  Dijalankan 2x ke dir berbeda -> sha256 IDENTIK (fee12c67...) — deterministik.
+Cerita: 55 (3 fitur + 12 sekunder + 40 ALSO). Tag: CONFIRMED 18 / OFFICIAL 20 /
+  REPORTED 14 / CLAIM 3. Berilustrasi: 15 (3 adegan fitur + 12 ikon sekunder).
+  STORIES.md: item bernomor 1-55 lengkap, tanpa yang hilang.
+BY THE NUMBERS: 6 angka (60 MPH, €45BN, 3.25%, 18 YRS, +12.2%, 250) — semua
+  dari cerita v1, tanpa riset/klaim baru.
+DATE CHECK: 14 item, muat 2 baris di band. Tarif Section 301 tetap di DATE CHECK.
+Peta: kontras dinaikkan (laut lebih gelap, darat lebih gelap, outline); 15 pin
+  bernomor, cluster Eropa/Korea di-nudge 2D agar terbaca.
+UTC strip: 6 entri, sama dengan v1.
+draw.py: "no overflow warnings" pada render final.
+
+Crop 2x diperiksa visual (features, secondaries, map, ALSO kiri+kanan, bawah):
+  - Semua 55 cerita kalimat lengkap, nol truncation.
+  - Semua tag + sumber bernama terlihat per cerita.
+  - Perbaikan yang dilakukan di sesi: (1) DATE CHECK 3 baris -> dipangkas
+    jadi 2 baris + font 8; (2) body fitur Macy's 5 baris -> 4 baris;
+    (3) balon kuning dihapus (tabrakan badge 100); (4) matahari dihapus
+    dari adegan India Gate (tabrakan teks 18 YEARS); (5) headline ALSO
+    #18/#52 bertabrakan tag -> dipendekkan ("ZELENSKY WARNS OF STRIKE",
+    "PRISONER SWAP ADVANCES"); (6) pin peta Eropa/Korea di-nudge 2D.
+  - Setelah perbaikan: tidak ada overlap teks/pin yang tersisa.
+
+Catatan kejujuran: angka "60 mph" fitur Macy's = angin sustained (brief);
+Barron's melaporkan hembusan hingga 65 mph — dicatat di STORIES.md.

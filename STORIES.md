@@ -1,74 +1,84 @@
-# STORIES — news-image-20261126, Builder A (broadsheet)
+# STORIES — news-image-20261126, Builder v2 (broadsheet, top half rebuilt)
 
 Kandidat: 55 cerita. Setiap cerita terjadi ATAU pertama dilaporkan pada
 Kamis 26 November 2026 di zona waktu mana pun. Bukti tanggal = URL + tanggal
 publikasi sumber primer di bawah. Cerita 25 Nov atau sebelumnya TIDAK masuk
 daftar ini — lihat DATE CHECK di akhir.
 
+Perubahan vs v1 (Builder A): paruh atas dibangun ulang — 3 fitur besar kini
+cerita konsensus (Macy's parade grounding, India 26/11 + Constitution Day,
+Gukesh Game 3), EU-stalls dan Bangkok turun ke sekunder, ditambah band
+BY THE NUMBERS. Himpunan 55 cerita SAMA dengan v1 (hanya tier berubah);
+tidak ada cerita baru, tidak ada riset baru.
+
 Format per baris: No. JUDUL | isi lengkap 1 kalimat | Sumber | Tag |
 Region/Bidang | BUKTI: URL — tanggal publikasi.
 
 ## FITUR BESAR (3, berilustrasi)
 
-1. EU SUMMIT STALLS | Pemimpin Uni Eropa menutup KTT Brussels tanpa kesepakatan
-soal anggaran 2028-34 senilai 1,58 triliun euro maupun pinjaman 45 miliar euro
-untuk Ukraina, dan akan mencoba lagi pada 17-18 Desember. | Reuters |
-CONFIRMED | Eropa/Politik | BUKTI:
-https://www.reuters.com/world/eu-leaders-wrestle-with-seven-year-budget-ukraine-financing-they-seek-december-2026-11-26/ — 26 Nov 2026.
+1. MACY'S 100TH PARADE GROUNDED | Nor'easter winds of 60 mph grounded the
+Macy's Thanksgiving Day Parade in New York on its 100th anniversary — the
+first weather delay in a century — as 350 flights were cancelled. |
+Barron's / FastCompany | CONFIRMED | Amerika Utara/Cuaca | BUKTI:
+https://www.barrons.com/articles/weather-macys-parade-thanksgiving-travel-flights-6480bdb7 — 26 Nov 2026.
+Catatan: 60 mph = angin sustained; Barron's melaporkan hembusan hingga
+65 mph. Yang difiturkan adalah grounding cuaca 26 Nov itu sendiri — BUKAN
+pengumuman penundaan 25 Nov (pengumuman itu tetap di DATE CHECK).
 
-2. GUKESH-SINDAROV DRAW | Game 3 Kejuaraan Dunia Catur di Jenewa berakhir remis
-setelah 60 langkah pertahanan Berlin yang menegangkan, sehingga skor imbang
-1,5-1,5 menjelang hari istirahat pertama. | Chess.com | CONFIRMED |
-Eropa/Olahraga | BUKTI:
-https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3 — 26 Nov 2026.
-
-3. BANGKOK REFINERY BLAST | Ledakan dan kebakaran di kilang Bangchak di distrik
-Phra Khanong, Bangkok, melukai sembilan orang, tiga di antaranya kritis, dan
-memaksa penutupan seluruh unit produksi sementara penyebabnya diselidiki. |
-AP via CNN | CONFIRMED | Asia Tenggara/Bencana | BUKTI:
-https://www.cnn.com/2026/11/26/asia/thailand-bangkok-explosion-fire-intl — 26 Nov 2026.
-
-## SEKUNDER BERILUSTRASI (12)
-
-4. INDIA REMEMBERS 26/11 | India memperingati Constitution Day sekaligus 18
+2. INDIA REMEMBERS 26/11 | India memperingati Constitution Day sekaligus 18
 tahun serangan Mumbai 26/11, dengan CM Fadnavis memberi penghormatan kepada
 para martir di Gateway of India. | ANI / IANS | OFFICIAL | Asia
 Selatan/Peringatan | BUKTI:
 https://www.nationpress.com/national/fadnavis-honours-2611-martyrs-in-mumbai — 26 Nov 2026.
 
-5. KYIV HIT BY MISSILES | Serangan rudal balistik Rusia semalam melukai tujuh
+3. GUKESH-SINDAROV DRAW | Game 3 Kejuaraan Dunia Catur di Jenewa berakhir remis
+setelah 60 langkah pertahanan Berlin yang menegangkan, sehingga skor imbang
+1,5-1,5 menjelang hari istirahat pertama. | Chess.com | CONFIRMED |
+Eropa/Olahraga | BUKTI:
+https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3 — 26 Nov 2026.
+
+## SEKUNDER BERILUSTRASI (12)
+
+4. EU SUMMIT STALLS | Pemimpin Uni Eropa menutup KTT Brussels tanpa kesepakatan
+soal anggaran 2028-34 senilai 1,58 triliun euro maupun pinjaman 45 miliar euro
+untuk Ukraina, dan akan mencoba lagi pada 17-18 Desember. | Reuters |
+CONFIRMED | Eropa/Politik | BUKTI:
+https://www.reuters.com/world/eu-leaders-wrestle-with-seven-year-budget-ukraine-financing-they-seek-december-2026-11-26/ — 26 Nov 2026.
+
+5. BANGKOK REFINERY BLAST | Ledakan dan kebakaran di kilang Bangchak di distrik
+Phra Khanong, Bangkok, melukai sembilan orang, tiga di antaranya kritis, dan
+memaksa penutupan seluruh unit produksi sementara penyebabnya diselidiki. |
+AP via CNN | CONFIRMED | Asia Tenggara/Bencana | BUKTI:
+https://www.cnn.com/2026/11/26/asia/thailand-bangkok-explosion-fire-intl — 26 Nov 2026.
+
+6. KYIV HIT BY MISSILES | Serangan rudal balistik Rusia semalam melukai tujuh
 orang dan menghantam sebuah mal plus dua gedung di Kyiv, di tengah 113 drone
 yang diluncurkan dan 87 di antaranya ditembak jatuh. | Reuters | CONFIRMED |
 Eropa Timur/Perang | BUKTI:
 https://www.tbsnews.net/world/russian-forces-hit-kyiv-ballistic-missiles-seven-wounded-mayor-says-1615166 — 26 Nov 2026.
 
-6. KOREA HIKES TO 3.25% | Bank of Korea menaikkan suku bunga acuan 25 basis poin
+7. KOREA HIKES TO 3.25% | Bank of Korea menaikkan suku bunga acuan 25 basis poin
 menjadi 3,25%, kenaikan ketiga tahun ini, sambil menaikkan proyeksi pertumbuhan
 2026 menjadi 3,9%. | Reuters | OFFICIAL | Asia Timur/Ekonomi | BUKTI:
 https://www.reuters.com/markets/asia/south-koreas-central-bank-resumes-tightening-with-quarter-point-hike-2026-11-26/ — 26 Nov 2026.
 
-7. GAZA: HAMAS OFFICIAL KILLED | Serangan Israel menewaskan pejabat Hamas
+8. GAZA: HAMAS OFFICIAL KILLED | Serangan Israel menewaskan pejabat Hamas
 Khaled Abu Nada beserta istrinya di Deir al-Balah, sembilan orang tewas
 semalam pada malam ketiga serangan udara meski gencatan senjata. | Reuters |
 CONFIRMED | Timur Tengah/Perang | BUKTI:
 https://www.reuters.com/world/middle-east/israel-kills-nine-gaza-including-hamas-appointed-deputy-education-minister-2026-11-26/ — 26 Nov 2026.
 
-8. JAZAN STRIKE KILLS ONE | Sebuah proyektil menghantam kilang di wilayah Jazan,
+9. JAZAN STRIKE KILLS ONE | Sebuah proyektil menghantam kilang di wilayah Jazan,
 Arab Saudi, menewaskan seorang pekerja Nepal dan melukai beberapa lainnya,
 sehingga sebagian operasi dihentikan sementara. | CNN | CONFIRMED | Timur
 Tengah/Energi | BUKTI:
 https://www.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl — 26 Nov 2026.
 
-9. KIM SHOWS NUCLEAR HAND | Media negara KCNA melaporkan Kim Jong Un meninjau
+10. KIM SHOWS NUCLEAR HAND | Media negara KCNA melaporkan Kim Jong Un meninjau
 pabrik bahan nuklir dan memerintahkan penyebaran senjata nuklir taktis yang
 lebih luas di berbagai domain. | KCNA via Reuters | REPORTED | Asia
 Timur/Keamanan | BUKTI:
 https://www.reuters.com/world/asia-pacific/north-koreas-kim-visits-nuclear-facilities-calls-wider-tactical-nuclear-weapons-2026-11-25/ — dilaporkan 26 Nov 2026 (KCNA, Kamis).
-
-10. THANKSGIVING WITHOUT PARADE | Nor'easter dengan hembusan hingga 65 mph
-menghantam New York pada Thanksgiving, pasar saham AS tutup, dan sekitar 350
-penerbangan dibatalkan. | Barron's / FastCompany | CONFIRMED | Amerika
-Utara/Cuaca | BUKTI: https://www.barrons.com/articles/weather-macys-parade-thanksgiving-travel-flights-6480bdb7 — 26 Nov 2026.
 
 11. PARIS STUDENTS MARCH | Sekitar 2.000 pelajar dan mahasiswa berbaris dari
 Bastille ke Pantheon menuntut lebih banyak dana pendidikan, dan aksi berakhir
@@ -110,7 +120,7 @@ Rusia, sementara 22 jenazah diserahkan ke arah sebaliknya, dan identifikasi DNA
 akan menyusul. | Coordination HQ via UNN | OFFICIAL | Eropa Timur/Perang |
 BUKTI: https://ukrmedia.news/en/suspilstvo/v-ukrainu-povernuly-tila-250-zahyblykh-viiskovykh/ — 26 Nov 2026.
 
-18. ZELENSKY WARNS OF NEW STRIKE | Presiden Zelensky mengatakan Rusia sedang
+18. ZELENSKY WARNS OF STRIKE | Presiden Zelensky mengatakan Rusia sedang
 menyiapkan serangan massal baru dalam beberapa hari ke depan dan meminta warga
 memperhatikan peringatan bahaya rudal. | Reuters | OFFICIAL | Eropa
 Timur/Perang | BUKTI:
@@ -273,7 +283,7 @@ BUKTI: rangkuman harian tertanggal 26 Nov 2026 (APC English and News Club).
 berbagai wilayah serta Laut Hitam dan Laut Azov. | h.ua | CLAIM | Eropa
 Timur/Perang | BUKTI: https://en.h.ua/topic/air-attacks — 26 Nov 2026.
 
-52. PRISONER SWAP TALKS ADVANCE | Moskow mengatakan daftar untuk pertukaran
+52. PRISONER SWAP ADVANCES | Moskow mengatakan daftar untuk pertukaran
 tahanan besar berikutnya sedang difinalisasi melalui perantara. | AWB News |
 REPORTED | Eropa Timur/Perang | BUKTI:
 https://theawbnews.com/russia-ukraine-body-exchange-november-2026/ — 26 Nov 2026.
@@ -308,7 +318,7 @@ BUKTI: siaran Arirang News Center, 26 Nov 2026.
 - US Section 301 tariff proposals, 14 economies — diumumkan 25 Nov 2026
   (USTR, 25 Nov). Yang 26 Nov adalah reaksi pasar + minyak (No. 32-33).
 - Houthi claim Ras Tanura refinery attack — 25 Nov 2026 (Reuters, 25 Nov).
-  Yang 26 Nov adalah serangan Jazan (No. 8) + penghentian pemuatan (No. 35).
+  Yang 26 Nov adalah serangan Jazan (No. 9) + penghentian pemuatan (No. 35).
 - South Africa Test sweep vs Bangladesh — 25 Nov 2026 (Cricbuzz, 25 Nov).
 - Vaibhav Sooryavanshi 204 off 53 balls — 24 Nov 2026 (A Sports, 24 Nov).
 - Kamarajar Port second container terminal, cabinet approval — 25 Nov 2026
@@ -318,6 +328,15 @@ BUKTI: siaran Arirang News Center, 26 Nov 2026.
 - Vance: Huang "not under investigation" — 25 Nov 2026 (CNN, 25 Nov).
 - Ukraine laser weapon "Blysk" first combat use — dilaporkan 25 Nov 2026
   (NY Post, 25 Nov).
+
+## BY THE NUMBERS (band, angka dari cerita di atas)
+
+- 60 MPH — nor'easter, cerita No. 1 (dan No. 46).
+- €45BN — pinjaman Ukraina, cerita No. 4.
+- 3.25% — suku bunga Bank of Korea, cerita No. 7.
+- 18 YRS — sejak serangan 26/11, cerita No. 2.
+- +12.2% — belanja modal Australia Q3, cerita No. 15.
+- 250 — prajurit gugur dikembalikan, cerita No. 17.
 
 ## PENGHITUNG
 
@@ -329,8 +348,7 @@ BUKTI: siaran Arirang News Center, 26 Nov 2026.
   Infrastruktur, Peringatan = 16 bidang.
 - Sumber bernama (berbeda): Reuters, AP, Chess.com, ANI, IANS, CNN, KCNA,
   Barron's, FastCompany, Franceinfo, ABC, ABS, h.ua, Coordination HQ (UNN),
-  myKhel, Guardian, Al Jazeera, NPR, CricRed, TechTimes, PublicFeed/PIB,
+  myKhel, Guardian, Al Jazeera, CricRed, TechTimes, PublicFeed/PIB,
   BDReports24, nmkhabar, India Shipping News, Arirang, AWB News, MB Finance,
-  Global Storyline, Daily digest (APC), The Popular Story, DailyFoxNews,
-  Inshorts = 30+ sumber.
+  Global Storyline, Daily digest (APC), The Popular Story, DailyFoxNews = 30+ sumber.
 - Tag: CONFIRMED 18, OFFICIAL 20, REPORTED 14, CLAIM 3 (total 55).

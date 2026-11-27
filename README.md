@@ -1,4 +1,4 @@
-# The World in One Day — Thursday 26 November 2026
+# The World in One Day — Thursday 26 November 2026 (v2)
 
 [![news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
 [![rank](https://make.fun/badge/news-image-20261126/tiVan0/makefun-news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
@@ -12,22 +12,25 @@ names the stories deliberately left out because they belong to an earlier day.
 ## What is in the picture
 
 - **Masthead + giant date** — "THURSDAY 26 NOVEMBER 2026", with a deck line of
-  the three leads: the EU summit, Gukesh–Sindarov Game 3, and the Bangkok
-  refinery blast.
-- **3 big illustrated features** — EU summit stalls on the budget and the
-  Ukraine loan; Gukesh–Sindarov draw Game 3 in Geneva (1.5–1.5); Bangkok
-  refinery blast hurts nine.
-- **12 illustrated secondaries** — India remembers 26/11, Kyiv hit by
-  missiles, Korea hikes to 3.25%, Gaza, Jazan, Kim's nuclear tour,
-  Thanksgiving without a parade, Paris students march, Pakistan's man in
-  orbit, Dhaka garment unrest, Champions League night, Australia's AI
-  build-out.
+  the three leads: the Macy's parade grounding, India remembers 26/11, and
+  the Gukesh–Sindarov draw.
+- **3 big illustrated features** — Nor'easter winds of 60 mph ground the
+  Macy's Thanksgiving Day Parade in New York on its 100th anniversary, the
+  first weather delay in a century; India marks Constitution Day and 18 years
+  since the 26/11 Mumbai attacks; Gukesh–Sindarov draw Game 3 in Geneva
+  (1.5–1.5, 60 moves).
+- **BY THE NUMBERS band** — 60 MPH, €45BN, 3.25%, 18 YRS, +12.2%, 250.
+- **12 illustrated secondaries** — EU summit stalls, Bangkok refinery blast,
+  Kyiv hit by missiles, Korea hikes to 3.25%, Gaza, Jazan strike, Kim's
+  nuclear tour, Paris students march, Pakistan's man in orbit, Dhaka garment
+  unrest, Champions League night, Australia's AI build-out.
 - **40 more stories, numbered 16–55** — each with one complete sentence, a
   named source, and a status tag (CONFIRMED / OFFICIAL / REPORTED / CLAIM).
 - **World map with numbered pins** for the 15 illustrated stories, **THE DAY
   IN UTC** timeline, and a **DATE CHECK** box listing 14 stories excluded
-  because they happened on 23–25 November (Macy's postponement, Cairo tanker
-  fire, Bangladesh wage award, Shenzhou-24 launch, and more).
+  because they happened on 23–25 November (the Macy's postponement
+  announcement, Cairo tanker fire, Bangladesh wage award, Shenzhou-24
+  docking, the Section 301 tariff plan, and more).
 - **Honesty footer** — every story happened or was first reported on 26
   November 2026; the pictures are drawn illustrations, not photographs.
 
