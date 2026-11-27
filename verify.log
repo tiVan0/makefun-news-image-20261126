@@ -1,0 +1,35 @@
+VERIFIKASI KANDIDAT A — news-image-20261126 (27 Nov 2026 ~07:53 WIB)
+================================================================
+Entrypoint: main.py (stdlib only, copy entry.png -> $MAKEFUN_OUTPUT_DIR/entry.png)
+Gambar: draw.py (PIL, digambar saat build) -> entry.png 1024x1024
+
+1) Entrypoint 2x (salinan segar, user biasa):
+   out1 sha256: ac7a67b89db185743bf2b39e4c7aedb2d82b40cb8c84d6345534ca70cec4e8a5
+   out2 sha256: ac7a67b89db185743bf2b39e4c7aedb2d82b40cb8c84d6345534ca70cec4e8a5
+   -> BYTE-IDENTICAL. LULUS.
+2) Entrypoint sebagai nobody (setpriv, salinan segar di /tmp/vb):
+   sha256: ac7a67b89db185743bf2b39e4c7aedb2d82b40cb8c84d6345534ca70cec4e8a5
+   -> sama dengan 2 run di atas. LULUS.
+3) draw.py deterministik (2x render): sha256 sama ac7a67b8... LULUS.
+4) Dimensi + ukuran (PIL): 1024x1024 PNG, 173247 byte < 1048576 (1 MiB). LULUS.
+5) Mode file: entry.png 0644 (world-readable). LULUS.
+6) Inspeksi visual (3 crop dibaca):
+   - Masthead + "THURSDAY 26 NOVEMBER 2026" jelas, deck 3 lead terbaca.
+   - 3 fitur besar + 12 sekunder berilustrasi = 15 ilustrasi, semua terbaca.
+   - Peta dunia + pin bernomor 1-15 (pin Eropa disebar setelah revisi).
+   - Strip THE DAY IN UTC 6 entri muat satu baris.
+   - Daftar 16-55 (4 kolom x 10) — semua judul + kalimat lengkap terbaca,
+     tidak ada teks terpotong; tag status terlihat.
+   - Kotak DATE CHECK (14 item 23-25 Nov) muat 3 baris; footer kejujuran 2 baris.
+   - Perbaikan visual: papan catur digambar ulang persegi + skor 1.5-1.5;
+     bintang EU dirapikan; pin peta disebar; api kilang diperlebar.
+   LULUS (dengan revisi di atas).
+7) Isi: 55 cerita (3 fitur + 12 sekunder + 40 bernomor), 9 region, 16 bidang,
+   30+ sumber bernama, tag CONFIRMED 18 / OFFICIAL 20 / REPORTED 14 / CLAIM 3.
+   STORIES.md memuat bukti tanggal (URL + tanggal publikasi) per cerita.
+   Koreksi disiplin tanggal vs brief awal: upah garmen Bangladesh +36% adalah
+   putusan 25 Nov -> cerita 26 Nov diganti protes + gas air mata; bantuan
+   India-Nepal 23 Nov -> DATE CHECK; Shenzhou-24 25 Nov -> DATE CHECK;
+   klaim Ras Tanura 25 Nov -> DATE CHECK (cerita 26 Nov = serangan Jazan);
+   Section 301 AS 25 Nov -> DATE CHECK; Sooryavanshi 204 = 24 Nov -> DATE CHECK.
+   LULUS.
